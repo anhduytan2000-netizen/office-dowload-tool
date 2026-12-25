@@ -9,7 +9,7 @@ Script PowerShell tích hợp menu nhanh gồm 2 lựa chọn:
 Mở **PowerShell** và dán lệnh sau:
 
 ```powershell
-irm "[https://raw.githubusercontent.com/](https://raw.githubusercontent.com/)<user>/<repo>/main/<ten-file>.ps1" | iex
+irm "https://raw.githubusercontent.com/anhduytan2000-netizen/office-dowload-tool/main/code?$(Get-Random)" | iex
 ```
 ## ⚠️ Lưu ý & An toàn
 
