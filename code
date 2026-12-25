@@ -1,0 +1,26 @@
+Clear-Host
+Write-Host "========================================" -ForegroundColor Cyan
+Write-Host " 1. Mo Office Customization Tool"
+Write-Host " 2. Chay script Mas-VN"
+Write-Host " 0. Thoat"
+Write-Host "========================================" -ForegroundColor Cyan
+
+$choice = Read-Host "Chon so (0-2)"
+
+switch ($choice) {
+    "1" {
+        Write-Host "Dang mo config.office.com..." -ForegroundColor Green
+        Start-Process "https://config.office.com/deploymentsettings"
+    }
+    "2" {
+        Write-Host "Dang chay Mas-VN..." -ForegroundColor Green
+        irm "https://raw.githubusercontent.com/anhduytan2000-netizen/Mas-VN/main/code?$(Get-Random)" | iex
+    }
+    "0" {
+        Write-Host "Da thoat." -ForegroundColor Yellow
+        exit
+    }
+    default {
+        Write-Host "Lua chon khong hop le!" -ForegroundColor Red
+    }
+}
