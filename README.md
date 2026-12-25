@@ -29,4 +29,5 @@ Lệnh `irm <URL> | iex` sẽ **tải và thực thi trực tiếp mã nguồn t
 - Nên tạo **điểm khôi phục hệ thống (System Restore Point)** trước khi chạy các script can thiệp sâu vào Windows/Office.
 
 ### 4. Miễn trừ trách nhiệm
-- Script này chỉ đóng vai trò là **menu lối tắt** hỗ trợ thao tác nhanh. Người dùng tự chịu trách nhiệm khi chạy các lệnh từ bên thứ ba trên thiết bị của mình.
+- Script này chỉ đóng vai trò là **menu lối tắt** hỗ trợ thao tác nhanh. Người dùng tự chịu trách nhiệm khi chạy các lệnh từ bên thứ ba trên thiết bị của mình,bạn có thể vi phạm pháp luật nếu dùng lậu
+- 
